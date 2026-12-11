@@ -1,7 +1,5 @@
 """Check real ADK constructors and vision callback wiring WITHOUT any network calls.
 
-Use after installing requirements.txt on the user's computer. The placeholder
-key is never sent anywhere: we do not create an ADK Runner or call the model.
 """
 
 from pathlib import Path
