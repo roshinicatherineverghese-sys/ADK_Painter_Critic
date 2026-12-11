@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+# Keep the entire outputs folder for final assignment submission:
+# outputs/images/round_001.png and the transcript are required.
+.test_tmp/
